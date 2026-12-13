@@ -1,7 +1,7 @@
 {
   "store": "chaldal",
   "base_url": "https://chaldal.com",
-  "fetched_at": "2026-12-12T21:29:41Z",
+  "fetched_at": "2026-12-13T20:51:04Z",
   "categories": [
     {
       "name": "Popular",
@@ -23,7 +23,7 @@
       "name": "Food",
       "cid": "2",
       "has_arrow": true,
-      "url": null,
+      "url": "https://chaldal.com/food",
       "subcategories": [],
       "products": []
     },
@@ -31,23 +31,183 @@
       "name": "Cleaning Supplies",
       "cid": "81",
       "has_arrow": true,
-      "url": null,
-      "subcategories": [],
-      "products": []
+      "url": "https://chaldal.com/cleaning",
+      "subcategories": [
+        {
+          "name": "Dishwashing Supplies",
+          "cid": "83",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Laundry",
+          "cid": "86",
+          "has_arrow": false,
+          "url": "https://chaldal.com/laundry",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Toilet Cleaners",
+          "cid": "84",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Napkins & Paper Products",
+          "cid": "87",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Pest Control",
+          "cid": "88",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Floor & Glass Cleaners",
+          "cid": "1542",
+          "has_arrow": false,
+          "url": "https://chaldal.com/floor-glass-cleaners",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Cleaning Accessories",
+          "cid": "1276",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Air Fresheners",
+          "cid": "82",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Disposables & Trash Bags",
+          "cid": "90",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Shoe Care",
+          "cid": "89",
+          "has_arrow": false,
+          "url": "https://chaldal.com/shoe-care",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Trash Bin & Basket",
+          "cid": "1545",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        }
+      ]
     },
     {
       "name": "Home & Kitchen",
       "cid": "1240",
       "has_arrow": true,
-      "url": null,
-      "subcategories": [],
-      "products": []
+      "url": "https://chaldal.com/home-kitchen",
+      "subcategories": [
+        {
+          "name": "Kitchen Accessories",
+          "cid": "85",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Kitchen Appliances",
+          "cid": "1269",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Lights & Electrical",
+          "cid": "1267",
+          "has_arrow": true,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Tools & Hardware",
+          "cid": "1268",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Basket & Bucket",
+          "cid": "1543",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Box & Container",
+          "cid": "1544",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Gardening",
+          "cid": "1527",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Rack & Organizer",
+          "cid": "1541",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Disposables",
+          "cid": "1540",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        }
+      ]
     },
     {
       "name": "Fashion & Lifestyle",
       "cid": "1553",
       "has_arrow": false,
-      "url": null,
+      "url": "https://chaldal.com/fashion-lifestyle",
       "subcategories": [],
       "products": []
     },
@@ -55,33 +215,257 @@
       "name": "Baby Care",
       "cid": "209",
       "has_arrow": true,
-      "url": null,
-      "subcategories": [],
-      "products": []
+      "url": "https://chaldal.com/babycare",
+      "subcategories": [
+        {
+          "name": "Diapers",
+          "cid": "211",
+          "has_arrow": true,
+          "url": "https://chaldal.com/diapers",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Baby Food",
+          "cid": "216",
+          "has_arrow": true,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Baby Skincare",
+          "cid": "223",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Wipes",
+          "cid": "212",
+          "has_arrow": false,
+          "url": "https://chaldal.com/wipes",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Baby Oral Care",
+          "cid": "1379",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Newborn Essentials",
+          "cid": "1483",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Baby Accessories",
+          "cid": "1378",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Feeders",
+          "cid": "234",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        }
+      ]
     },
     {
       "name": "Personal Care",
       "cid": "30",
       "has_arrow": true,
-      "url": null,
-      "subcategories": [],
-      "products": []
+      "url": "https://chaldal.com/personal-care",
+      "subcategories": [
+        {
+          "name": "Women's Care",
+          "cid": "1494",
+          "has_arrow": true,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Men's Care",
+          "cid": "1495",
+          "has_arrow": true,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Handwash",
+          "cid": "40",
+          "has_arrow": true,
+          "url": "https://chaldal.com/handwash",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Tissue & Wipes",
+          "cid": "41",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Oral Care",
+          "cid": "1697",
+          "has_arrow": true,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Skin Care",
+          "cid": "1698",
+          "has_arrow": true,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Talcom Powder",
+          "cid": "190",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Hair Color",
+          "cid": "1504",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        }
+      ]
     },
     {
       "name": "Stationery & Office",
       "cid": "3",
       "has_arrow": true,
-      "url": null,
-      "subcategories": [],
-      "products": []
+      "url": "https://chaldal.com/stationery-office",
+      "subcategories": [
+        {
+          "name": "Office Electronics",
+          "cid": "1530",
+          "has_arrow": true,
+          "url": "https://chaldal.com/office-electronics",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Organizers",
+          "cid": "201",
+          "has_arrow": true,
+          "url": "https://chaldal.com/organizers",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Writing & Printing",
+          "cid": "113",
+          "has_arrow": true,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Paper Supplies",
+          "cid": "1529",
+          "has_arrow": true,
+          "url": "https://chaldal.com/paper-supplies",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "School Supplies",
+          "cid": "1531",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Arts & Crafts",
+          "cid": "1475",
+          "has_arrow": true,
+          "url": "https://chaldal.com/arts-crafts",
+          "subcategories": [],
+          "products": []
+        }
+      ]
     },
     {
       "name": "Pet Care",
       "cid": "229",
       "has_arrow": true,
-      "url": null,
-      "subcategories": [],
-      "products": []
+      "url": "https://chaldal.com/pet-care",
+      "subcategories": [
+        {
+          "name": "Cat Food",
+          "cid": "1254",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Cat Litters",
+          "cid": "1257",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Kitten Food",
+          "cid": "1383",
+          "has_arrow": false,
+          "url": "https://chaldal.com/kitten-food",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Dog Food",
+          "cid": "1255",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Grooming & Cleaning",
+          "cid": "1547",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Bird & Other Pet Food",
+          "cid": "1679",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        }
+      ]
     },
     {
       "name": "Toys & Sports",
@@ -125,7 +509,7 @@
     }
   ],
   "_meta": {
-    "leaf_categories": 0,
+    "leaf_categories": 13,
     "total_products": 0
   }
 }
