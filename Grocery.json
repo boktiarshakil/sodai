@@ -1,7 +1,7 @@
 {
   "store": "chaldal",
   "base_url": "https://chaldal.com",
-  "fetched_at": "2026-12-13T20:51:04Z",
+  "fetched_at": "2026-12-15T00:24:46Z",
   "categories": [
     {
       "name": "Popular",
@@ -24,8 +24,296 @@
       "cid": "2",
       "has_arrow": true,
       "url": "https://chaldal.com/food",
-      "subcategories": [],
-      "products": []
+      "subcategories": [
+        {
+          "name": "Fruits & Vegetables",
+          "cid": "7",
+          "has_arrow": true,
+          "url": "https://chaldal.com/fruits-vegetables",
+          "subcategories": [
+            {
+              "name": "Fresh Vegetables",
+              "cid": "12",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Fresh Fruits",
+              "cid": "11",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            }
+          ]
+        },
+        {
+          "name": "Meat & Fish",
+          "cid": "23",
+          "has_arrow": true,
+          "url": "https://chaldal.com/meat-fish",
+          "subcategories": [
+            {
+              "name": "Chicken & Poultry",
+              "cid": "1593",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Premium Perishables",
+              "cid": "1725",
+              "has_arrow": false,
+              "url": "https://chaldal.com/premium-perishables",
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Frozen Fish",
+              "cid": "1235",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Meat",
+              "cid": "1696",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Tofu & Meat Alternatives",
+              "cid": "9",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Dried Fish",
+              "cid": "1238",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            }
+          ]
+        },
+        {
+          "name": "Cooking",
+          "cid": "104",
+          "has_arrow": true,
+          "url": "https://chaldal.com/cooking",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Sauces & Pickles",
+          "cid": "1631",
+          "has_arrow": true,
+          "url": "https://chaldal.com/sauces-pickles",
+          "subcategories": [
+            {
+              "name": "Tomato Sauces",
+              "cid": "1632",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Pickles",
+              "cid": "78",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Cooking Sauces",
+              "cid": "1703",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Other Table Sauces",
+              "cid": "1633",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            }
+          ]
+        },
+        {
+          "name": "Dairy & Eggs",
+          "cid": "58",
+          "has_arrow": true,
+          "url": "https://chaldal.com/dairy",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Breakfast",
+          "cid": "14",
+          "has_arrow": true,
+          "url": "https://chaldal.com/breakfast",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Candy & Chocolate",
+          "cid": "51",
+          "has_arrow": true,
+          "url": "https://chaldal.com/candy-chocolate",
+          "subcategories": [
+            {
+              "name": "Chocolates",
+              "cid": "1600",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Wafers",
+              "cid": "1602",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Candies",
+              "cid": "1599",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Gums, Mints & Mouth Fresheners",
+              "cid": "1605",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Jellies & Marshmallows",
+              "cid": "1607",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            }
+          ]
+        },
+        {
+          "name": "Snacks",
+          "cid": "49",
+          "has_arrow": true,
+          "url": "https://chaldal.com/snacks",
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Beverages",
+          "cid": "17",
+          "has_arrow": true,
+          "url": "https://chaldal.com/beverages",
+          "subcategories": [
+            {
+              "name": "Tea",
+              "cid": "18",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Soft Drinks",
+              "cid": "20",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Coffee",
+              "cid": "1377",
+              "has_arrow": false,
+              "url": "https://chaldal.com/coffees",
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Syrups & Powder Drinks",
+              "cid": "189",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Juice",
+              "cid": "19",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Water",
+              "cid": "22",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            }
+          ]
+        },
+        {
+          "name": "Baking",
+          "cid": "100",
+          "has_arrow": true,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Frozen & Canned",
+          "cid": "65",
+          "has_arrow": true,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Diabetic Food",
+          "cid": "191",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        },
+        {
+          "name": "Ice Cream",
+          "cid": "71",
+          "has_arrow": false,
+          "url": null,
+          "subcategories": [],
+          "products": []
+        }
+      ]
     },
     {
       "name": "Cleaning Supplies",
@@ -45,7 +333,7 @@
           "name": "Laundry",
           "cid": "86",
           "has_arrow": false,
-          "url": "https://chaldal.com/laundry",
+          "url": null,
           "subcategories": [],
           "products": []
         },
@@ -77,7 +365,7 @@
           "name": "Floor & Glass Cleaners",
           "cid": "1542",
           "has_arrow": false,
-          "url": "https://chaldal.com/floor-glass-cleaners",
+          "url": null,
           "subcategories": [],
           "products": []
         },
@@ -85,7 +373,7 @@
           "name": "Cleaning Accessories",
           "cid": "1276",
           "has_arrow": false,
-          "url": null,
+          "url": "https://chaldal.com/cleaning-accessories",
           "subcategories": [],
           "products": []
         },
@@ -109,7 +397,7 @@
           "name": "Shoe Care",
           "cid": "89",
           "has_arrow": false,
-          "url": "https://chaldal.com/shoe-care",
+          "url": null,
           "subcategories": [],
           "products": []
         },
@@ -141,7 +429,7 @@
           "name": "Kitchen Appliances",
           "cid": "1269",
           "has_arrow": false,
-          "url": null,
+          "url": "https://chaldal.com/kitchen-appliances",
           "subcategories": [],
           "products": []
         },
@@ -149,9 +437,41 @@
           "name": "Lights & Electrical",
           "cid": "1267",
           "has_arrow": true,
-          "url": null,
-          "subcategories": [],
-          "products": []
+          "url": "https://chaldal.com/lights-electrical",
+          "subcategories": [
+            {
+              "name": "Lights",
+              "cid": "1713",
+              "has_arrow": false,
+              "url": "https://chaldal.com/lights",
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Mosquito Swatter",
+              "cid": "1714",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Electric & Multiplug",
+              "cid": "1715",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Electronics",
+              "cid": "1716",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            }
+          ]
         },
         {
           "name": "Tools & Hardware",
@@ -207,7 +527,7 @@
       "name": "Fashion & Lifestyle",
       "cid": "1553",
       "has_arrow": false,
-      "url": "https://chaldal.com/fashion-lifestyle",
+      "url": null,
       "subcategories": [],
       "products": []
     },
@@ -222,8 +542,48 @@
           "cid": "211",
           "has_arrow": true,
           "url": "https://chaldal.com/diapers",
-          "subcategories": [],
-          "products": []
+          "subcategories": [
+            {
+              "name": "Medium (5-13 kg) Diapers",
+              "cid": "1673",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Large (10-16 kg) Diapers",
+              "cid": "1676",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Extra Large (15+ kg) Diapers",
+              "cid": "1677",
+              "has_arrow": false,
+              "url": "https://chaldal.com/extra-large-15-kg-diapers",
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Small (3-7 kg) Diapers",
+              "cid": "1672",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Newborn (2-5 kg) Diapers",
+              "cid": "1671",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            }
+          ]
         },
         {
           "name": "Baby Food",
@@ -245,7 +605,7 @@
           "name": "Wipes",
           "cid": "212",
           "has_arrow": false,
-          "url": "https://chaldal.com/wipes",
+          "url": null,
           "subcategories": [],
           "products": []
         },
@@ -269,7 +629,7 @@
           "name": "Baby Accessories",
           "cid": "1378",
           "has_arrow": false,
-          "url": null,
+          "url": "https://chaldal.com/baby-accessories",
           "subcategories": [],
           "products": []
         },
@@ -310,8 +670,24 @@
           "cid": "40",
           "has_arrow": true,
           "url": "https://chaldal.com/handwash",
-          "subcategories": [],
-          "products": []
+          "subcategories": [
+            {
+              "name": "Liquid Handwash",
+              "cid": "1638",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Hand Sanitizer",
+              "cid": "1645",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            }
+          ]
         },
         {
           "name": "Tissue & Wipes",
@@ -341,7 +717,7 @@
           "name": "Talcom Powder",
           "cid": "190",
           "has_arrow": false,
-          "url": null,
+          "url": "https://chaldal.com/talcom-powder",
           "subcategories": [],
           "products": []
         },
@@ -366,16 +742,88 @@
           "cid": "1530",
           "has_arrow": true,
           "url": "https://chaldal.com/office-electronics",
-          "subcategories": [],
-          "products": []
+          "subcategories": [
+            {
+              "name": "Batteries",
+              "cid": "230",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Calculators",
+              "cid": "1539",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            }
+          ]
         },
         {
           "name": "Organizers",
           "cid": "201",
           "has_arrow": true,
           "url": "https://chaldal.com/organizers",
-          "subcategories": [],
-          "products": []
+          "subcategories": [
+            {
+              "name": "Tapes, Glues & Adhesive",
+              "cid": "226",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Stapler & Punch",
+              "cid": "1533",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Organizing Accessories",
+              "cid": "202",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Cutting",
+              "cid": "204",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Files & Folders",
+              "cid": "203",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Measuring Tools",
+              "cid": "1535",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Desk Organizers",
+              "cid": "1532",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            }
+          ]
         },
         {
           "name": "Writing & Printing",
@@ -390,8 +838,24 @@
           "cid": "1529",
           "has_arrow": true,
           "url": "https://chaldal.com/paper-supplies",
-          "subcategories": [],
-          "products": []
+          "subcategories": [
+            {
+              "name": "Printing Paper",
+              "cid": "207",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            },
+            {
+              "name": "Diaries & Notebooks",
+              "cid": "119",
+              "has_arrow": false,
+              "url": null,
+              "subcategories": [],
+              "products": []
+            }
+          ]
         },
         {
           "name": "School Supplies",
@@ -405,7 +869,7 @@
           "name": "Arts & Crafts",
           "cid": "1475",
           "has_arrow": true,
-          "url": "https://chaldal.com/arts-crafts",
+          "url": null,
           "subcategories": [],
           "products": []
         }
@@ -429,7 +893,7 @@
           "name": "Cat Litters",
           "cid": "1257",
           "has_arrow": false,
-          "url": null,
+          "url": "https://chaldal.com/cat-litters",
           "subcategories": [],
           "products": []
         },
@@ -437,7 +901,7 @@
           "name": "Kitten Food",
           "cid": "1383",
           "has_arrow": false,
-          "url": "https://chaldal.com/kitten-food",
+          "url": null,
           "subcategories": [],
           "products": []
         },
