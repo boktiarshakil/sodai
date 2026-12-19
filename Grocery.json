@@ -1,7 +1,7 @@
 {
   "store": "chaldal",
   "base_url": "https://chaldal.com",
-  "fetched_at": "2026-12-18T11:55:24Z",
+  "fetched_at": "2026-12-19T11:25:44Z",
   "categories": [
     {
       "name": "Popular",
@@ -23,225 +23,17 @@
       "name": "Food",
       "cid": "2",
       "has_arrow": true,
-      "url": "https://chaldal.com/food",
-      "subcategories": [
-        {
-          "name": "Fruits & Vegetables",
-          "cid": "7",
-          "has_arrow": true,
-          "url": "https://chaldal.com/fruits-vegetables",
-          "subcategories": [
-            {
-              "name": "Fresh Vegetables",
-              "cid": "12",
-              "has_arrow": false,
-              "url": null,
-              "subcategories": [],
-              "products": []
-            },
-            {
-              "name": "Fresh Fruits",
-              "cid": "11",
-              "has_arrow": false,
-              "url": null,
-              "subcategories": [],
-              "products": []
-            }
-          ]
-        },
-        {
-          "name": "Meat & Fish",
-          "cid": "23",
-          "has_arrow": true,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Cooking",
-          "cid": "104",
-          "has_arrow": true,
-          "url": "https://chaldal.com/cooking",
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Sauces & Pickles",
-          "cid": "1631",
-          "has_arrow": true,
-          "url": "https://chaldal.com/sauces-pickles",
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Dairy & Eggs",
-          "cid": "58",
-          "has_arrow": true,
-          "url": "https://chaldal.com/dairy",
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Breakfast",
-          "cid": "14",
-          "has_arrow": true,
-          "url": "https://chaldal.com/breakfast",
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Candy & Chocolate",
-          "cid": "51",
-          "has_arrow": true,
-          "url": "https://chaldal.com/candy-chocolate",
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Snacks",
-          "cid": "49",
-          "has_arrow": true,
-          "url": "https://chaldal.com/snacks",
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Beverages",
-          "cid": "17",
-          "has_arrow": true,
-          "url": "https://chaldal.com/beverages",
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Baking",
-          "cid": "100",
-          "has_arrow": true,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Frozen & Canned",
-          "cid": "65",
-          "has_arrow": true,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Diabetic Food",
-          "cid": "191",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Ice Cream",
-          "cid": "71",
-          "has_arrow": false,
-          "url": "https://chaldal.com/ice-cream",
-          "subcategories": [],
-          "products": []
-        }
-      ]
+      "url": null,
+      "subcategories": [],
+      "products": []
     },
     {
       "name": "Cleaning Supplies",
       "cid": "81",
       "has_arrow": true,
-      "url": "https://chaldal.com/cleaning",
-      "subcategories": [
-        {
-          "name": "Dishwashing Supplies",
-          "cid": "83",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Laundry",
-          "cid": "86",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Toilet Cleaners",
-          "cid": "84",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Napkins & Paper Products",
-          "cid": "87",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Pest Control",
-          "cid": "88",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Floor & Glass Cleaners",
-          "cid": "1542",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Cleaning Accessories",
-          "cid": "1276",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Air Fresheners",
-          "cid": "82",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Disposables & Trash Bags",
-          "cid": "90",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Shoe Care",
-          "cid": "89",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        },
-        {
-          "name": "Trash Bin & Basket",
-          "cid": "1545",
-          "has_arrow": false,
-          "url": null,
-          "subcategories": [],
-          "products": []
-        }
-      ]
+      "url": null,
+      "subcategories": [],
+      "products": []
     },
     {
       "name": "Home & Kitchen",
@@ -263,7 +55,7 @@
       "name": "Baby Care",
       "cid": "209",
       "has_arrow": true,
-      "url": "https://chaldal.com/babycare",
+      "url": null,
       "subcategories": [],
       "products": []
     },
@@ -333,7 +125,7 @@
     }
   ],
   "_meta": {
-    "leaf_categories": 9,
+    "leaf_categories": 0,
     "total_products": 0
   }
 }
